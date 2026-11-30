@@ -11,7 +11,7 @@ namespace APIVerve.API.ShoeSizeConverter
     public class ShoeSizeConverterQueryOptions
     {
         /// <summary>
-        /// The shoe size to convert
+        /// The shoe size to convert: a number, a fraction (9 1/2, 9½, EU 42 2/3), or a US kids size with its suffix (11C toddler/little kid, 5Y big kid; W or M picks the adult scale)
         /// </summary>
         [JsonProperty("size")]
         public string Size { get; set; }
