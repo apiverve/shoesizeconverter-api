@@ -30,6 +30,7 @@ declare module '@apiverve/shoesizeconverter' {
       gender:      null | string;
       conversions: Conversions;
       note:        null | string;
+      inputScale:  null;
   }
   
   interface Conversions {

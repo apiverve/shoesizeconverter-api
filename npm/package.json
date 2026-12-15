@@ -1,6 +1,6 @@
 {
   "name": "@apiverve/shoesizeconverter",
-  "version": "1.2.7",
+  "version": "1.2.8",
   "description": "Shoe Size Converter translates footwear measurements across regional standards, including US, UK, Australian, European, Mexican, Korean and Japanese sizing systems. Provide a size, source region, and gender category to get US, UK and Australian equivalents, with paid plans adding European, Mexican, Korean, Japanese, and centimeter measurements.",
   "main": "index.js",
   "types": "index.d.ts",
