@@ -77,16 +77,17 @@ $client = new Client(
     "input_region": "US",
     "gender": "men",
     "conversions": {
-      "cm": 29.1,
-      "jp": 29.1,
+      "cm": 27,
+      "jp": 27,
       "us": 9,
-      "uk": 8.1,
-      "au": 8.1,
-      "eu": 43.7,
-      "mx": 13.7,
-      "kr": 43.7
+      "uk": 8,
+      "au": 8,
+      "eu": 42.5,
+      "mx": 27,
+      "kr": 270.2
     },
-    "note": "Sizes are approximate and may vary by manufacturer"
+    "note": "Sizes are approximate and may vary by manufacturer",
+    "input_scale": null
   }
 }
 ```
