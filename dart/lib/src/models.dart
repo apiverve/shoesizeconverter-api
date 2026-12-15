@@ -61,6 +61,7 @@ class ShoesizeconverterData {
   String? gender;
   ShoesizeconverterDataConversions? conversions;
   String? note;
+  dynamic inputScale;
 
   ShoesizeconverterData({
     this.inputSize,
@@ -68,6 +69,7 @@ class ShoesizeconverterData {
     this.gender,
     this.conversions,
     this.note,
+    this.inputScale,
   });
 
   factory ShoesizeconverterData.fromJson(Map<String, dynamic> json) => ShoesizeconverterData(
@@ -76,6 +78,7 @@ class ShoesizeconverterData {
       gender: json['gender'],
       conversions: json['conversions'] != null ? ShoesizeconverterDataConversions.fromJson(json['conversions']) : null,
       note: json['note'],
+      inputScale: json['input_scale'],
     );
 }
 
