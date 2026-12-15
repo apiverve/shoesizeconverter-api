@@ -46,30 +46,33 @@ namespace APIVerve.API.ShoeSizeConverter
 
         [JsonProperty("note")]
         public string Note { get; set; }
+
+        [JsonProperty("input_scale")]
+        public object InputScale { get; set; }
     }
 
     public partial class Conversions
     {
         [JsonProperty("cm")]
-        public double? Cm { get; set; }
+        public long? Cm { get; set; }
 
         [JsonProperty("jp")]
-        public double? Jp { get; set; }
+        public long? Jp { get; set; }
 
         [JsonProperty("us")]
         public long? Us { get; set; }
 
         [JsonProperty("uk")]
-        public double? Uk { get; set; }
+        public long? Uk { get; set; }
 
         [JsonProperty("au")]
-        public double? Au { get; set; }
+        public long? Au { get; set; }
 
         [JsonProperty("eu")]
         public double? Eu { get; set; }
 
         [JsonProperty("mx")]
-        public double? Mx { get; set; }
+        public long? Mx { get; set; }
 
         [JsonProperty("kr")]
         public double? Kr { get; set; }
